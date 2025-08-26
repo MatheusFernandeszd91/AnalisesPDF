@@ -3,8 +3,8 @@ import os
 
 # === CONFIGURAÇÃO ===
 PUBLIC_KEY = "project_public_e95c56074b3098c8d73df5d96c815669_PwZWH39ba970b51131ae53000eaa82c6c4959"
-PDFS_SEMANAIS = os.path.expanduser("~/Downloads/pdfs_semanais")
-PASTA_SAIDA = os.path.expanduser("~/Downloads/Checklists-somados")
+PDFS_SEMANAIS = os.path.expanduser(r"\\10.0.0.194\op04.4-ast_produção\1. APRENDIZ - PRODUÇÃO\6. CHECKLIST 2025\CHECKLIST - PDF")
+PASTA_SAIDA = os.path.expanduser("~\Downloads\Checklists-somados")
 
 def soma_pdfs(lista_pdfs_usuario=None):
     ilovepdf = ILovePdf(PUBLIC_KEY, verify_ssl=True)
@@ -14,7 +14,6 @@ def soma_pdfs(lista_pdfs_usuario=None):
 
         for pdf_semanal in os.listdir(PDFS_SEMANAIS):
             if nome_arquivo_usuario == pdf_semanal:
-                # Achou correspondência → faz merge
                 task = ilovepdf.new_task("merge")
 
                 caminho_pdf_semanal = os.path.join(PDFS_SEMANAIS, pdf_semanal)
