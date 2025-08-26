@@ -60,22 +60,14 @@ class JanelaPrincipal(QMainWindow):
         '''
 
         if caminhos:  # Verifica se o usuário selecionou algo
-            self.lista_pdfs = caminhos
-
             self.checkbox_avancar = QCheckBox(self)
             self.checkbox_avancar.hide() #oculta a checkbox
 
             self.label_feedback.setText(f"{len(caminhos)} PDF(s) selecionado(s), avançar?")
 
-            if(len(caminhos) >= 10):
-                self.checkbox_avancar.show() #mostra a checkbox
-                self.checkbox_avancar.setGeometry(225,285,100,30)
-                self.checkbox_avancar.clicked.connect( lambda: self.checkbox_clicada(caminhos)) #lambda: é para a função não ser chamada instantaneamente, a checkbox precisa primeiro ser clicada para depois ser chamada a função.
-            
-            else:
-                self.checkbox_avancar.show()
-                self.checkbox_avancar.setGeometry(220,285,100,30)
-                self.checkbox_avancar.clicked.connect( lambda: self.checkbox_clicada(caminhos)) 
+            self.checkbox_avancar.show()
+            self.checkbox_avancar.setGeometry(192,286,100,30)
+            self.checkbox_avancar.clicked.connect( lambda: self.checkbox_clicada(caminhos)) 
 
     def checkbox_clicada(self,caminhos):
         if self.checkbox_avancar.isChecked():
