@@ -1824,10 +1824,6 @@
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\_distutils_hack\\override.py',
    'PYMODULE'),
-  ('tracemalloc',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tracemalloc.py',
-   'PYMODULE'),
   ('_py_abc',
    'C:\\Users\\BPM '
    'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_py_abc.py',
@@ -1835,6 +1831,10 @@
   ('stringprep',
    'C:\\Users\\BPM '
    'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stringprep.py',
+   'PYMODULE'),
+  ('tracemalloc',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tracemalloc.py',
    'PYMODULE'),
   ('juntarpdfs',
    'C:\\Users\\BPM '
@@ -2208,85 +2208,85 @@
    'C:\\Users\\BPM '
    'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\python313.dll',
    'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\imageformats\\qtiff.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qtiff.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\imageformats\\qsvg.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qsvg.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\platforms\\qminimal.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qminimal.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\generic\\qtuiotouchplugin.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\generic\\qtuiotouchplugin.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\imageformats\\qtga.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qtga.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\imageformats\\qjpeg.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qjpeg.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\platforms\\qwindows.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qwindows.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\iconengines\\qsvgicon.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\iconengines\\qsvgicon.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\imageformats\\qico.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qico.dll',
-   'BINARY'),
   ('PyQt5\\Qt5\\plugins\\imageformats\\qicns.dll',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qicns.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\platformthemes\\qxdgdesktopportal.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platformthemes\\qxdgdesktopportal.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\imageformats\\qwebp.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qwebp.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\imageformats\\qgif.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qgif.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\platforms\\qoffscreen.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qoffscreen.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\plugins\\platforms\\qwebgl.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qwebgl.dll',
    'BINARY'),
   ('PyQt5\\Qt5\\plugins\\imageformats\\qwbmp.dll',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qwbmp.dll',
    'BINARY'),
-  ('PyQt5\\Qt5\\bin\\libGLESv2.dll',
+  ('PyQt5\\Qt5\\plugins\\imageformats\\qtga.dll',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\libGLESv2.dll',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qtga.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\imageformats\\qwebp.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qwebp.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\platforms\\qminimal.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qminimal.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\platformthemes\\qxdgdesktopportal.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platformthemes\\qxdgdesktopportal.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\platforms\\qoffscreen.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qoffscreen.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\iconengines\\qsvgicon.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\iconengines\\qsvgicon.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\imageformats\\qtiff.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qtiff.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\platforms\\qwindows.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qwindows.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\platforms\\qwebgl.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\platforms\\qwebgl.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\imageformats\\qjpeg.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qjpeg.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\imageformats\\qsvg.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qsvg.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\imageformats\\qgif.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qgif.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\imageformats\\qico.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\imageformats\\qico.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\plugins\\generic\\qtuiotouchplugin.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\plugins\\generic\\qtuiotouchplugin.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\bin\\d3dcompiler_47.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\d3dcompiler_47.dll',
    'BINARY'),
   ('PyQt5\\Qt5\\bin\\libEGL.dll',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\libEGL.dll',
    'BINARY'),
+  ('PyQt5\\Qt5\\bin\\libGLESv2.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\libGLESv2.dll',
+   'BINARY'),
   ('PyQt5\\Qt5\\bin\\opengl32sw.dll',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\opengl32sw.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\bin\\d3dcompiler_47.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\d3dcompiler_47.dll',
    'BINARY'),
   ('PyQt5\\Qt5\\plugins\\styles\\qwindowsvistastyle.dll',
    'C:\\Users\\BPM '
@@ -2380,21 +2380,21 @@
    'C:\\Users\\BPM '
    'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\VCRUNTIME140.dll',
    'BINARY'),
-  ('PyQt5\\Qt5\\bin\\Qt5Core.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Core.dll',
-   'BINARY'),
   ('PyQt5\\Qt5\\bin\\Qt5Gui.dll',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Gui.dll',
    'BINARY'),
+  ('PyQt5\\Qt5\\bin\\Qt5Core.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Core.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\bin\\Qt5DBus.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5DBus.dll',
+   'BINARY'),
   ('PyQt5\\Qt5\\bin\\Qt5Svg.dll',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Svg.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\bin\\Qt5Network.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Network.dll',
    'BINARY'),
   ('PyQt5\\Qt5\\bin\\MSVCP140.dll',
    'C:\\Users\\BPM '
@@ -2404,25 +2404,25 @@
    'C:\\Users\\BPM '
    'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\VCRUNTIME140_1.dll',
    'BINARY'),
-  ('PyQt5\\Qt5\\bin\\Qt5DBus.dll',
+  ('PyQt5\\Qt5\\bin\\Qt5Network.dll',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5DBus.dll',
-   'BINARY'),
-  ('PyQt5\\Qt5\\bin\\Qt5Quick.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Quick.dll',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Network.dll',
    'BINARY'),
   ('PyQt5\\Qt5\\bin\\Qt5WebSockets.dll',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5WebSockets.dll',
    'BINARY'),
-  ('PyQt5\\Qt5\\bin\\VCRUNTIME140_1.dll',
+  ('PyQt5\\Qt5\\bin\\Qt5Quick.dll',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\VCRUNTIME140_1.dll',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Quick.dll',
    'BINARY'),
   ('PyQt5\\Qt5\\bin\\VCRUNTIME140.dll',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\bin\\VCRUNTIME140_1.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\VCRUNTIME140_1.dll',
    'BINARY'),
   ('PyQt5\\Qt5\\bin\\Qt5Widgets.dll',
    'C:\\Users\\BPM '
@@ -2448,13 +2448,13 @@
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\MSVCP140_1.dll',
    'BINARY'),
-  ('PyQt5\\Qt5\\bin\\Qt5QmlModels.dll',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5QmlModels.dll',
-   'BINARY'),
   ('PyQt5\\Qt5\\bin\\Qt5Qml.dll',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5Qml.dll',
+   'BINARY'),
+  ('PyQt5\\Qt5\\bin\\Qt5QmlModels.dll',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\bin\\Qt5QmlModels.dll',
    'BINARY')],
  [],
  [],
@@ -2466,33 +2466,33 @@
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\assets\\images\\BrazilParaibaMine.jpg',
    'DATA'),
-  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\REQUESTED',
+  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\RECORD',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\REQUESTED',
-   'DATA'),
-  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\METADATA',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\METADATA',
-   'DATA'),
-  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\WHEEL',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\WHEEL',
-   'DATA'),
-  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\INSTALLER',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\INSTALLER',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\RECORD',
    'DATA'),
   ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\top_level.txt',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\top_level.txt',
    'DATA'),
-  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\RECORD',
+  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\METADATA',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\RECORD',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\METADATA',
+   'DATA'),
+  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\INSTALLER',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\INSTALLER',
+   'DATA'),
+  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\WHEEL',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\WHEEL',
    'DATA'),
   ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\LICENSE',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\LICENSE',
+   'DATA'),
+  ('setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\REQUESTED',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\importlib_metadata-8.0.0.dist-info\\REQUESTED',
    'DATA'),
   ('setuptools\\_vendor\\jaraco\\text\\Lorem ipsum.txt',
    'C:\\Users\\BPM '
@@ -2507,89 +2507,85 @@
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\certifi\\py.typed',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_hu.qm',
+  ('PyQt5\\Qt5\\translations\\qt_lv.qm',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_hu.qm',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_lv.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_ja.qm',
+  ('PyQt5\\Qt5\\translations\\qt_sl.qm',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ja.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_fr.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_fr.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_cs.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_cs.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_zh_TW.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_zh_TW.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_da.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_da.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_ko.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ko.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_uk.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_uk.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_it.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_it.qm',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_sl.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_de.qm',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_de.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_bg.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_bg.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_fr.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_fr.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_es.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_es.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_it.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_it.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_sv.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_sv.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_bg.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_bg.qm',
-   'DATA'),
   ('PyQt5\\Qt5\\translations\\qtbase_fi.qm',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_fi.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_cs.qm',
+  ('PyQt5\\Qt5\\translations\\qt_help_ru.qm',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_cs.qm',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ru.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_bg.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_bg.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_ja.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ja.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_pl.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_pl.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_zh_CN.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_zh_CN.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_gd.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_gd.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_pl.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_pl.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_ca.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ca.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_tr.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_tr.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qtbase_sk.qm',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_sk.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_sk.qm',
+  ('PyQt5\\Qt5\\translations\\qt_help_gl.qm',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_sk.qm',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_gl.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_fr.qm',
+  ('PyQt5\\Qt5\\translations\\qt_help_da.qm',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_fr.qm',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_da.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_sk.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_sk.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_ca.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ca.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_bg.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_bg.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_ja.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ja.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qtbase_he.qm',
    'C:\\Users\\BPM '
@@ -2599,193 +2595,25 @@
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_da.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_ko.qm',
+  ('PyQt5\\Qt5\\translations\\qtbase_hu.qm',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ko.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_he.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_he.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_tr.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_tr.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_de.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_de.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_gl.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_gl.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_de.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_de.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_da.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_da.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_gl.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_gl.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_lv.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_lv.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_fa.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_fa.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_pt.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_pt.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_zh_CN.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_zh_CN.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_gd.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_gd.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_tr.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_tr.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_es.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_es.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_uk.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_uk.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_it.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_it.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_lv.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_lv.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_ja.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ja.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_ar.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ar.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_ru.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ru.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_en.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_en.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_pl.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_pl.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_ko.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ko.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_ru.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ru.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_es.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_es.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_zh_CN.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_zh_CN.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_sk.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_sk.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_ca.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ca.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_bg.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_bg.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_en.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_en.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_gd.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_gd.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_ar.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ar.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_pl.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_pl.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_cs.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_cs.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_uk.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_uk.qm',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_hu.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_fi.qm',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_fi.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_ja.qm',
+  ('PyQt5\\Qt5\\translations\\qt_en.qm',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ja.qm',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_en.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qtbase_hu.qm',
+  ('PyQt5\\Qt5\\translations\\qt_zh_TW.qm',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_hu.qm',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_zh_TW.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_zh_TW.qm',
+  ('PyQt5\\Qt5\\translations\\qt_pt.qm',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_zh_TW.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_pl.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_pl.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_tr.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_tr.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_sl.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_sl.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_hu.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_hu.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_ca.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ca.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_help_ca.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ca.qm',
-   'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_ar.qm',
-   'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ar.qm',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_pt.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_help_en.qm',
    'C:\\Users\\BPM '
@@ -2795,13 +2623,185 @@
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_zh_TW.qm',
    'DATA'),
-  ('PyQt5\\Qt5\\translations\\qt_lt.qm',
+  ('PyQt5\\Qt5\\translations\\qt_help_sk.qm',
    'C:\\Users\\BPM '
-   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_lt.qm',
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_sk.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_zh_TW.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_zh_TW.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_uk.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_uk.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_fr.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_fr.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_it.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_it.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_tr.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_tr.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_ko.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ko.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_tr.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_tr.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_ko.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ko.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_fa.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_fa.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_cs.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_cs.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_zh_CN.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_zh_CN.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_gl.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_gl.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_ar.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ar.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_ja.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ja.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_en.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_en.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_ar.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ar.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_de.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_de.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_lv.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_lv.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_ko.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ko.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_fr.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_fr.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qt_help_sl.qm',
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_sl.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_ru.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_ru.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_it.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_it.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_sv.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_sv.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_gd.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_gd.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_fr.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_fr.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_uk.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_uk.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_he.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_he.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_hu.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_hu.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_es.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_es.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_de.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_de.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_es.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_es.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_da.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_da.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_uk.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_uk.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_cs.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_cs.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_it.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_it.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_es.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_es.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_pl.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_pl.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_hu.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_hu.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_lt.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_lt.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qtbase_ca.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qtbase_ca.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_ar.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_ar.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_cs.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_cs.qm',
+   'DATA'),
+  ('PyQt5\\Qt5\\translations\\qt_help_bg.qm',
+   'C:\\Users\\BPM '
+   'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\.venv\\Lib\\site-packages\\PyQt5\\Qt5\\translations\\qt_help_bg.qm',
    'DATA'),
   ('PyQt5\\Qt5\\translations\\qtbase_ru.qm',
    'C:\\Users\\BPM '
@@ -2811,45 +2811,25 @@
    'C:\\Users\\BPM '
    'A-0110\\OneDrive\\Documentos\\Junção_Checklists\\build\\index\\base_library.zip',
    'DATA')],
- [('locale',
+ [('reprlib',
    'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\locale.py',
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\reprlib.py',
    'PYMODULE'),
-  ('_collections_abc',
+  ('linecache',
    'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_collections_abc.py',
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\linecache.py',
    'PYMODULE'),
-  ('collections',
+  ('stat',
    'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\collections\\__init__.py',
-   'PYMODULE'),
-  ('genericpath',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\genericpath.py',
-   'PYMODULE'),
-  ('_weakrefset',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_weakrefset.py',
-   'PYMODULE'),
-  ('warnings',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\warnings.py',
-   'PYMODULE'),
-  ('sre_compile',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_compile.py',
-   'PYMODULE'),
-  ('abc',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\abc.py',
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stat.py',
    'PYMODULE'),
   ('sre_constants',
    'C:\\Users\\BPM '
    'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_constants.py',
    'PYMODULE'),
-  ('posixpath',
+  ('sre_parse',
    'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\posixpath.py',
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_parse.py',
    'PYMODULE'),
   ('copyreg',
    'C:\\Users\\BPM '
@@ -2859,13 +2839,53 @@
    'C:\\Users\\BPM '
    'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ntpath.py',
    'PYMODULE'),
-  ('weakref',
+  ('re._parser',
    'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\weakref.py',
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_parser.py',
    'PYMODULE'),
-  ('traceback',
+  ('re._constants',
    'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\traceback.py',
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_constants.py',
+   'PYMODULE'),
+  ('re._compiler',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_compiler.py',
+   'PYMODULE'),
+  ('re._casefix',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_casefix.py',
+   'PYMODULE'),
+  ('re',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\__init__.py',
+   'PYMODULE'),
+  ('genericpath',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\genericpath.py',
+   'PYMODULE'),
+  ('collections',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\collections\\__init__.py',
+   'PYMODULE'),
+  ('abc',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\abc.py',
+   'PYMODULE'),
+  ('_collections_abc',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_collections_abc.py',
+   'PYMODULE'),
+  ('posixpath',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\posixpath.py',
+   'PYMODULE'),
+  ('codecs',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\codecs.py',
+   'PYMODULE'),
+  ('_weakrefset',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_weakrefset.py',
    'PYMODULE'),
   ('encodings.zlib_codec',
    'C:\\Users\\BPM '
@@ -3355,73 +3375,53 @@
    'C:\\Users\\BPM '
    'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\__init__.py',
    'PYMODULE'),
-  ('functools',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\functools.py',
-   'PYMODULE'),
-  ('io',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\io.py',
-   'PYMODULE'),
-  ('enum',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py',
-   'PYMODULE'),
-  ('reprlib',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\reprlib.py',
-   'PYMODULE'),
-  ('linecache',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\linecache.py',
-   'PYMODULE'),
-  ('operator',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\operator.py',
-   'PYMODULE'),
   ('keyword',
    'C:\\Users\\BPM '
    'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\keyword.py',
    'PYMODULE'),
-  ('re._parser',
+  ('sre_compile',
    'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_parser.py',
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_compile.py',
    'PYMODULE'),
-  ('re._constants',
+  ('heapq',
    'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_constants.py',
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\heapq.py',
    'PYMODULE'),
-  ('re._compiler',
+  ('weakref',
    'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_compiler.py',
-   'PYMODULE'),
-  ('re._casefix',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_casefix.py',
-   'PYMODULE'),
-  ('re',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\__init__.py',
-   'PYMODULE'),
-  ('sre_parse',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_parse.py',
-   'PYMODULE'),
-  ('stat',
-   'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stat.py',
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\weakref.py',
    'PYMODULE'),
   ('types',
    'C:\\Users\\BPM '
    'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\types.py',
    'PYMODULE'),
-  ('codecs',
+  ('functools',
    'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\codecs.py',
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\functools.py',
    'PYMODULE'),
-  ('heapq',
+  ('locale',
    'C:\\Users\\BPM '
-   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\heapq.py',
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\locale.py',
+   'PYMODULE'),
+  ('enum',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py',
+   'PYMODULE'),
+  ('warnings',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\warnings.py',
+   'PYMODULE'),
+  ('operator',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\operator.py',
+   'PYMODULE'),
+  ('traceback',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\traceback.py',
+   'PYMODULE'),
+  ('io',
+   'C:\\Users\\BPM '
+   'A-0110\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\io.py',
    'PYMODULE'),
   ('os',
    'C:\\Users\\BPM '
