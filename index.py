@@ -25,10 +25,10 @@ class JanelaPrincipal(QMainWindow):
         label_imagem_background.setPixmap(pixmap)  
         label_imagem_background.setGeometry(0, 0, 800, 336)  
 
-        # Texto
+        # Texto inicial
         label_título = QLabel(
-            "Olá, deseja somar seus pdf's? Clique em selecionar\n          e em seguida marque a checkbox!",
-            self
+            "Olá, deseja somar seus pdf's? Clique em selecionar\n"
+            "          e em seguida marque a checkbox!", self
         )
         label_título.setFont(QFont("poppins", 10))
         label_título.setGeometry(10, 100, 400, 40)
@@ -36,7 +36,7 @@ class JanelaPrincipal(QMainWindow):
 
         # Botão
         button_selecionar = QPushButton("SELECIONAR", self)
-        button_selecionar.setGeometry(80, 200, 140, 50)
+        button_selecionar.setGeometry(80, 180, 140, 50)
         button_selecionar.setStyleSheet("""
             QPushButton {
                 background-color: #357661;   
@@ -55,12 +55,15 @@ class JanelaPrincipal(QMainWindow):
         """)
         button_selecionar.clicked.connect(self.receber_pdfs)
 
-        # Label de feedback
-        self.label_feedback = QLabel("Nenhum PDF recebido ainda", self)
-        self.label_feedback.setGeometry(20, 250, 460, 100)
-        self.label_feedback.setStyleSheet("color:white; font:poppins")
+        # Label fixo → feedback de seleção
+        self.label_feedback_selecao = QLabel("Nenhum PDF recebido ainda", self)
+        self.label_feedback_selecao.setGeometry(20, 260, 640, 30)
+        self.label_feedback_selecao.setStyleSheet("color:white; font:poppins")
 
-        self.lista_pdfs = []
+        # Label dinâmico → mensagens em tempo real
+        self.label_feedback_processamento = QLabel("", self)
+        self.label_feedback_processamento.setGeometry(5, 290, 640, 30)
+        self.label_feedback_processamento.setStyleSheet("color:yellow; font:poppins")
 
     def receber_pdfs(self):
         caminhos, _ = QFileDialog.getOpenFileNames(
@@ -68,18 +71,22 @@ class JanelaPrincipal(QMainWindow):
         )
 
         if caminhos:
-            self.checkbox_avancar = QCheckBox(self)
-            self.checkbox_avancar.hide()
-
-            self.label_feedback.setText(f"{len(caminhos)} PDF(s) selecionado(s), avançar?")
-
+            self.checkbox_avancar = QCheckBox("Avançar", self)
+            self.checkbox_avancar.setGeometry(190, 261, 100, 30)
             self.checkbox_avancar.show()
-            self.checkbox_avancar.setGeometry(192, 286, 100, 30)
+
+            # Atualiza apenas o label de seleção
+            self.label_feedback_selecao.setText(f"{len(caminhos)} PDF(s) selecionado(s), avançar?")
+            self.label_feedback_processamento.setText("")  # limpa mensagens antigas
+
             self.checkbox_avancar.clicked.connect(lambda: self.checkbox_clicada(caminhos))
 
     def checkbox_clicada(self, caminhos):
         if self.checkbox_avancar.isChecked():
-            soma_pdfs(caminhos)
+            # soma_pdfs agora é um gerador → processa e atualiza a GUI em tempo real
+            for estado, nome, mensagem in soma_pdfs(caminhos):
+                self.label_feedback_processamento.setText(mensagem)  # <-- usa o label de processamento
+                QApplication.processEvents()  # força refresh da interface
 
 if __name__ == "__main__":
     app = QApplication(sys.argv)
