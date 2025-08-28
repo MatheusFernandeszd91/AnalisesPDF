@@ -15,17 +15,15 @@ class JanelaPrincipal(QMainWindow):
         self.setWindowTitle("Junção de PDF")
         self.setFixedSize(686, 336)
 
-        # Ícone da janela
         self.setWindowIcon(QIcon(resource_path("assets/icons/BPM.ico")))
 
-        # Fundo
         label_imagem_background = QLabel(self)
         pixmap = QPixmap(resource_path("assets/images/BrazilParaibaMine.jpg"))
+        #Esse resource_path é para que seja possível o executável identificar as imagens
         pixmap = pixmap.scaled(686, 336)  
         label_imagem_background.setPixmap(pixmap)  
         label_imagem_background.setGeometry(0, 0, 800, 336)  
 
-        # Texto inicial
         label_título = QLabel(
             "Olá, deseja somar seus pdf's? Clique em selecionar\n"
             "          e em seguida marque a checkbox!", self
@@ -34,9 +32,9 @@ class JanelaPrincipal(QMainWindow):
         label_título.setGeometry(10, 100, 400, 40)
         label_título.setStyleSheet("color:white")
 
-        # Botão
         button_selecionar = QPushButton("SELECIONAR", self)
         button_selecionar.setGeometry(80, 180, 140, 50)
+        #setStyleSheet modifica de acordo com CSS
         button_selecionar.setStyleSheet("""
             QPushButton {
                 background-color: #357661;   
@@ -55,12 +53,12 @@ class JanelaPrincipal(QMainWindow):
         """)
         button_selecionar.clicked.connect(self.receber_pdfs)
 
-        # Label fixo → feedback de seleção
+        #Label que mostra ao usuário quantos arquivos pdf foram salvos
         self.label_feedback_selecao = QLabel("Nenhum PDF recebido ainda", self)
         self.label_feedback_selecao.setGeometry(20, 260, 640, 30)
         self.label_feedback_selecao.setStyleSheet("color:white; font:poppins")
 
-        # Label dinâmico → mensagens em tempo real
+        # Label que mostra em tempo real que arquivo foi salvo ou não encontrado
         self.label_feedback_processamento = QLabel("", self)
         self.label_feedback_processamento.setGeometry(5, 290, 640, 30)
         self.label_feedback_processamento.setStyleSheet("color:yellow; font:poppins")

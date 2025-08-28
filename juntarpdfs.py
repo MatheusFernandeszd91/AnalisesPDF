@@ -49,9 +49,16 @@ def soma_pdfs(lista_pdfs_usuario=None):
 
                         mensagem = f"✅ PDFs combinados e salvos como '{nome_final}'!"
                         yield (True, nome_final, mensagem)
+
+                        # esse yield retorna o valor booleano true quando ele de fato é encontrado e renomeado, junto da mensagem.
+
                         break
+
                 break  # achou o PDF, não precisa continuar procurando
 
         if not encontrado:
-            mensagem = f"❌ Seu arquivo '{nome_arquivo_usuario}' não condiz com nenhum dos PDFs semanais!"
+            mensagem = f"❌'{nome_arquivo_usuario}' não condiz com nenhum dos PDFs semanais!"
             yield (False, nome_arquivo_usuario, mensagem)
+    
+    mensagem = "✅ Todos os seus arquivos foram analisados."
+    yield (True, nome_arquivo_usuario, mensagem)
