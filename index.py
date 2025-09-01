@@ -70,7 +70,7 @@ class JanelaPrincipal(QMainWindow):
 
         if caminhos:
             self.checkbox_avancar = QCheckBox("Avançar", self)
-            self.checkbox_avancar.setGeometry(190, 261, 100, 30)
+            self.checkbox_avancar.setGeometry(192, 261, 100, 30)
             self.checkbox_avancar.show()
 
             # Atualiza apenas o label de seleção

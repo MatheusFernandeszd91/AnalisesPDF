@@ -1,5 +1,3 @@
-A parte do arquivo executável foi feita inteiramente pelo chatgpt, pois era complexo demais. As modificações no código fonte para que as imagen funcionem no arquivo executável também foram feitas por ele. Inicialmente o programa não tinha sido projetado para ser um arquivo executável, então tinha feito ele sozinho mesmo e com as informações dos arquivos aparecendo somente no terminal, mas posteriormente percebi que com um arquivo executável a coisa seria mais prática, então adaptei ele para isso.
-
 Caso o código fonte do arquivo for modificado precisará refazer o arquivo executável, se for preciso use:
 pyinstaller --onefile --noconsole --add-data "assets;assets" index.py
 
