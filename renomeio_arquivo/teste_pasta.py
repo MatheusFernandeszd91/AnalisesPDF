@@ -26,8 +26,6 @@ for arquivo in pdfs:
         for linha in linhas:
             if not linha.isspace() and len(linha)>0:
                 print(linha)
-
-            print(os.path.splitext(arquivo)[0])
             
             if os.path.splitext(arquivo)[0] in linha: #Pega o nome do arquivo 
                 print("Achei")
