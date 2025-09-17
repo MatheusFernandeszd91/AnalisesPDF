@@ -81,7 +81,7 @@ class JanelaPrincipal(QMainWindow):
 
     def checkbox_clicada(self, caminhos):
         if self.checkbox_avancar.isChecked():
-            # soma_pdfs agora é um gerador → processa e atualiza a GUI em tempo real
+            # soma_pdfs agora é um gerador, processa e atualiza a interface em tempo real
             for estado, nome, mensagem in soma_pdfs(caminhos):
                 self.label_feedback_processamento.setText(mensagem)  # <-- usa o label de processamento
                 QApplication.processEvents()  # força refresh da interface
