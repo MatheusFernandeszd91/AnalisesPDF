@@ -2,6 +2,7 @@ import sys, os
 from PyQt5.QtWidgets import QApplication, QMainWindow, QPushButton, QLabel, QFileDialog, QCheckBox
 from PyQt5.QtGui import QIcon, QPixmap, QFont
 from juntarpdfs import soma_pdfs
+from renomeio_arquivo.renomeio_arquivos_usuarios import Renomear_arquivos
 
 def resource_path(relative_path):
     """Permite acessar recursos mesmo quando empacotado com PyInstaller"""
@@ -85,6 +86,7 @@ class JanelaPrincipal(QMainWindow):
             for estado, nome, mensagem in soma_pdfs(caminhos):
                 self.label_feedback_processamento.setText(mensagem)  # <-- usa o label de processamento
                 QApplication.processEvents()  # força refresh da interface
+                Renomear_arquivos(caminhos)
 
 if __name__ == "__main__":
     app = QApplication(sys.argv)
