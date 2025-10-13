@@ -1,5 +1,7 @@
 from pylovepdf.ilovepdf import ILovePdf
 import os
+from renomeio_arquivo.renomeio_arquivos_usuarios import Renomear_arquivos
+pdfs_nao_encontrados = []
 
 PUBLIC_KEY = "project_public_e95c56074b3098c8d73df5d96c815669_PwZWH39ba970b51131ae53000eaa82c6c4959"
 
@@ -19,11 +21,11 @@ def soma_pdfs(lista_pdfs_usuario=None):
     ilovepdf = ILovePdf(PUBLIC_KEY, verify_ssl=True)
 
     for pdf_usuario in lista_pdfs_usuario:
-        nome_arquivo_usuario = os.path.basename(pdf_usuario)
+        novo_nome = Renomear_arquivos(pdf_usuario)
 
         encontrado = False
         for pdf_semanal in os.listdir(PDFS_SEMANAIS):
-            if nome_arquivo_usuario == pdf_semanal:
+            if novo_nome == pdf_semanal:
                 encontrado = True
                 task = ilovepdf.new_task("merge")
 
@@ -57,8 +59,18 @@ def soma_pdfs(lista_pdfs_usuario=None):
                 break  # achou o PDF, não precisa continuar procurando
 
         if not encontrado:
-            mensagem = f"❌'{nome_arquivo_usuario}' não condiz com nenhum dos PDFs semanais!"
-            yield (False, nome_arquivo_usuario, mensagem)
+            mensagem = f"❌'{novo_nome}' não condiz com nenhum dos PDFs semanais!"
+            yield (False, novo_nome, mensagem)
+            caminho_a_ser_apagado = "C:/Users/BPM A-0110/Downloads/CHECKLIST - MATHEUS/CHECKLISTS - DIGITALIZADOS/"
+            pdf_errado = pdf_usuario.replace(caminho_a_ser_apagado,"")
+            pdfs_nao_encontrados.append(pdf_errado)
     
     mensagem = "✅ Todos os seus arquivos foram analisados."
-    yield (True, nome_arquivo_usuario, mensagem)
+    yield (True, novo_nome, mensagem)
+
+    print(mensagem)
+
+    if pdfs_nao_encontrados:
+        print("\nNão foram encontrados os seguintes pdfs:")
+        for pdf in pdfs_nao_encontrados:
+            print("\n",pdf)
