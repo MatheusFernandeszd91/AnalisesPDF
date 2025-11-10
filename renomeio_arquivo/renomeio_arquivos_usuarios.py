@@ -56,11 +56,11 @@ def Renomear_arquivos(pdf):
                 print("Achei")
                 return "CAÇAMBA FORD.pdf"
             
-            elif "CAÇAMBINHA AZUL" in linha:
+            elif "AZUL" in linha:
                 print("Achei")
                 return "CAÇAMBINHA AZUL.pdf"
             
-            elif "CACAMBINHA VERMELHA" in linha:
+            elif "VERMELHA" in linha:
                 print("Achei")
                 return "CAÇAMBINHA VERMELHA.pdf"
 
