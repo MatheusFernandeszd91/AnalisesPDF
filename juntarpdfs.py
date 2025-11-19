@@ -5,6 +5,10 @@ pdfs_nao_encontrados = []
 
 PUBLIC_KEY = "project_public_e95c56074b3098c8d73df5d96c815669_PwZWH39ba970b51131ae53000eaa82c6c4959"
 
+PDFS_DIGITALIZADOS = os.path.expanduser(
+    r"C:\Users\BPM A-0110\Downloads\CHECKLIST - MATHEUS\CHECKLISTS - DIGITALIZADOS"
+)
+
 PDFS_SEMANAIS = os.path.expanduser(
     r"\\10.0.0.194\op04.4-ast_produção\1. APRENDIZ - PRODUÇÃO\6. CHECKLIST 2025\CHECKLIST - PDF"
 )
@@ -65,9 +69,15 @@ def soma_pdfs(lista_pdfs_usuario=None):
             pdf_errado = pdf_usuario.replace(caminho_a_ser_apagado,"")
             pdfs_nao_encontrados.append(pdf_errado)
     
+    for foto in os.listdir(PDFS_DIGITALIZADOS): #Esse proceso é para apagar todas as fotos que são geradas automaticamente na pasta
+        nome_foto = os.path.basename(foto)
+        if nome_foto.endswith("pagina-1.jpg"):
+            caminho_completo_foto = os.path.join(PDFS_DIGITALIZADOS,foto)
+            os.remove(caminho_completo_foto)
+
     mensagem = "✅ Todos os seus arquivos foram analisados."
     yield (True, novo_nome, mensagem)
-
+    
     print(mensagem)
 
     if pdfs_nao_encontrados:
