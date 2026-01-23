@@ -102,7 +102,7 @@ def Renomear_arquivos(pdf):
             
             elif "PENEIRA GRANDE" in linha:
                 print("Achei")
-                return "PENEIRA GRANDE.pdf"
+                return "PENEIRA.pdf"
             
         else:
             print("Não foi encontrado nenhum arquivo.")
