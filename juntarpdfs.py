@@ -10,7 +10,7 @@ PDFS_DIGITALIZADOS = os.path.expanduser(
 )
 
 PDFS_SEMANAIS = os.path.expanduser(
-    r"\\10.0.0.194\op04.4-ast_produção\1. APRENDIZ - PRODUÇÃO\6. CHECKLIST 2025\CHECKLIST - PDF"
+    r"\\10.0.0.194\op04.4-ast_produção\1. APRENDIZ - PRODUÇÃO\7. CHECKLIST 2026\CHECKLIST - PDF"
 )
 
 PASTA_SAIDA = os.path.expanduser(
