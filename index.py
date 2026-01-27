@@ -56,7 +56,7 @@ class JanelaPrincipal(QMainWindow):
 
         #Label que mostra ao usuário quantos arquivos pdf foram salvos
         self.label_feedback_selecao = QLabel("Nenhum PDF recebido ainda", self)
-        self.label_feedback_selecao.setGeometry(20, 260, 640, 30)
+        self.label_feedback_selecao.setGeometry(20, 260, 640, 60)
         self.label_feedback_selecao.setStyleSheet("color:white; font:poppins")
 
         # Label que mostra em tempo real que arquivo foi salvo ou não encontrado
@@ -71,13 +71,17 @@ class JanelaPrincipal(QMainWindow):
 
         if caminhos:
             self.checkbox_avancar = QCheckBox("Avançar", self)
-            self.checkbox_avancar.setGeometry(192, 261, 100, 30)
+            self.checkbox_avancar.setGeometry(188, 264, 100, 30)
             self.checkbox_avancar.show()
 
             # Atualiza apenas o label de seleção
-            self.label_feedback_selecao.setText(f"{len(caminhos)} PDF(s) selecionado(s), avançar?")
-            self.label_feedback_processamento.setText("")  # limpa mensagens antigas
-
+            self.label_feedback_selecao.setText(f"{len(caminhos)} PDF(s) selecionado(s), avançar?\n\nCaso queira juntar no método simples marque essa checkbox!")
+            self.checkbox_avancar_simples = QCheckBox("Avançar no simples", self)
+            self.checkbox_avancar_simples.setGeometry(319, 289, 100, 30)
+            self.checkbox_avancar_simples.show()
+            
+            self.label_feedback_processamento.setText("")  #limpa mensagens antigas e começa atualizar
+            
             self.checkbox_avancar.clicked.connect(lambda: self.checkbox_clicada(caminhos))
 
     def checkbox_clicada(self, caminhos):

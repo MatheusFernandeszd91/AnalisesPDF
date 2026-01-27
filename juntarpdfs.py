@@ -71,7 +71,7 @@ def soma_pdfs(lista_pdfs_usuario=None):
     
     for foto in os.listdir(PDFS_DIGITALIZADOS): #Esse proceso é para apagar todas as fotos que são geradas automaticamente na pasta
         nome_foto = os.path.basename(foto)
-        if nome_foto.endswith("pagina-1.jpg"):
+        if nome_foto.endswith(".jpg"):
             caminho_completo_foto = os.path.join(PDFS_DIGITALIZADOS,foto)
             os.remove(caminho_completo_foto)
 
