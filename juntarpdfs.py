@@ -125,7 +125,5 @@ def soma_pdfs_simples(lista_pdfs_usuario=None):
 
         if not encontrado_simples:
             mensagem = f"❌'{pdf_usuario}' não condiz com nenhum dos PDFs semanais!"
-            yield (False, novo_nome, mensagem)
-            caminho_a_ser_apagado = "C:/Users/BPM A-0110/Downloads/CHECKLIST - MATHEUS/CHECKLISTS - DIGITALIZADOS/"
-            pdf_errado = pdf_usuario.replace(caminho_a_ser_apagado,"")
-            pdfs_nao_encontrados.append(pdf_errado)
+            yield (False,nome_arquivo_usuario_simples, mensagem)
+            pdfs_nao_encontrados.append(nome_arquivo_usuario_simples)
