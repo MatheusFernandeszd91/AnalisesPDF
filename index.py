@@ -1,7 +1,7 @@
 import sys, os
 from PyQt5.QtWidgets import QApplication, QMainWindow, QPushButton, QLabel, QFileDialog, QCheckBox
 from PyQt5.QtGui import QIcon, QPixmap, QFont
-from juntarpdfs import soma_pdfs
+from juntarpdfs import soma_pdfs, soma_pdfs_simples
 
 
 def resource_path(relative_path):
@@ -56,12 +56,12 @@ class JanelaPrincipal(QMainWindow):
 
         #Label que mostra ao usuário quantos arquivos pdf foram salvos
         self.label_feedback_selecao = QLabel("Nenhum PDF recebido ainda", self)
-        self.label_feedback_selecao.setGeometry(20, 260, 640, 60)
+        self.label_feedback_selecao.setGeometry(20, 250, 640, 60)
         self.label_feedback_selecao.setStyleSheet("color:white; font:poppins")
 
         # Label que mostra em tempo real que arquivo foi salvo ou não encontrado
         self.label_feedback_processamento = QLabel("", self)
-        self.label_feedback_processamento.setGeometry(5, 290, 640, 30)
+        self.label_feedback_processamento.setGeometry(15, 305, 640, 30)
         self.label_feedback_processamento.setStyleSheet("color:yellow; font:poppins")
 
     def receber_pdfs(self):
@@ -71,14 +71,15 @@ class JanelaPrincipal(QMainWindow):
 
         if caminhos:
             self.checkbox_avancar = QCheckBox("Avançar", self)
-            self.checkbox_avancar.setGeometry(188, 264, 100, 30)
+            self.checkbox_avancar.setGeometry(188, 254, 100, 30)
             self.checkbox_avancar.show()
 
             # Atualiza apenas o label de seleção
             self.label_feedback_selecao.setText(f"{len(caminhos)} PDF(s) selecionado(s), avançar?\n\nCaso queira juntar no método simples marque essa checkbox!")
             self.checkbox_avancar_simples = QCheckBox("Avançar no simples", self)
-            self.checkbox_avancar_simples.setGeometry(319, 289, 100, 30)
+            self.checkbox_avancar_simples.setGeometry(319, 279, 100, 30)
             self.checkbox_avancar_simples.show()
+            self.checkbox_avancar_simples.clicked.connect(lambda: self.checkbox_clicada_simples(caminhos))
             
             self.label_feedback_processamento.setText("")  #limpa mensagens antigas e começa atualizar
             
@@ -91,7 +92,13 @@ class JanelaPrincipal(QMainWindow):
                 self.label_feedback_processamento.setText(mensagem)  # <-- usa o label de processamento
                 QApplication.processEvents()  # força refresh da interface
                 
-
+    def checkbox_clicada_simples(self, caminhos):
+        if self.checkbox_avancar_simples.isChecked():
+            # soma_pdfs agora é um gerador, processa e atualiza a interface em tempo real
+            for estado, nome, mensagem in soma_pdfs_simples(caminhos):
+                self.label_feedback_processamento.setText(mensagem)  # <-- usa o label de processamento
+                QApplication.processEvents()  # força refresh da interface
+                
 if __name__ == "__main__":
     app = QApplication(sys.argv)
     janela = JanelaPrincipal()

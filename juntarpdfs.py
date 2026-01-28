@@ -84,3 +84,48 @@ def soma_pdfs(lista_pdfs_usuario=None):
         print("\nNão foram encontrados os seguintes pdfs:")
         for pdf in pdfs_nao_encontrados:
             print("\n",pdf)
+
+def soma_pdfs_simples(lista_pdfs_usuario=None):
+    ilovepdf = ILovePdf(PUBLIC_KEY, verify_ssl=True)
+    for pdf_usuario in lista_pdfs_usuario:
+        encontrado_simples = False
+        nome_arquivo_usuario_simples = os.path.basename(pdf_usuario)
+        for pdf_semanal in os.listdir(PDFS_SEMANAIS):
+            if nome_arquivo_usuario_simples == pdf_semanal:
+                encontrado_simples = True
+                task = ilovepdf.new_task("merge")
+
+                caminho_pdf_semanal = os.path.join(PDFS_SEMANAIS, pdf_semanal)
+                task.add_file(caminho_pdf_semanal)
+                task.add_file(pdf_usuario)
+
+                os.makedirs(PASTA_SAIDA, exist_ok=True)
+                task.set_output_folder(PASTA_SAIDA)
+
+                task.execute()
+                task.download()
+                task.delete_current_task()
+
+                nome_final = os.path.basename(nome_arquivo_usuario_simples)
+
+                for nome in os.listdir(PASTA_SAIDA):
+                    if nome.startswith("merge") and nome.endswith(".pdf"):
+                        arquivo_baixado = os.path.join(PASTA_SAIDA, nome)
+                        novo_caminho = os.path.join(PASTA_SAIDA, nome_final)
+                        os.rename(arquivo_baixado, novo_caminho)
+
+                        mensagem = f"✅ PDFs combinados e salvos como '{nome_final}'!"
+                        yield (True, nome_final, mensagem)
+
+                        # esse yield retorna o valor booleano true quando ele de fato é encontrado e renomeado, junto da mensagem.
+
+                        break
+
+                break  # achou o PDF, não precisa continuar procurando
+
+        if not encontrado_simples:
+            mensagem = f"❌'{pdf_usuario}' não condiz com nenhum dos PDFs semanais!"
+            yield (False, novo_nome, mensagem)
+            caminho_a_ser_apagado = "C:/Users/BPM A-0110/Downloads/CHECKLIST - MATHEUS/CHECKLISTS - DIGITALIZADOS/"
+            pdf_errado = pdf_usuario.replace(caminho_a_ser_apagado,"")
+            pdfs_nao_encontrados.append(pdf_errado)
