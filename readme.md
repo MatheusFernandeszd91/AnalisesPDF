@@ -1,6 +1,7 @@
-Caso o código fonte do arquivo for modificado precisará refazer o arquivo executável, se for preciso use:
-pyinstaller --onefile --noconsole --add-data "assets;assets" index.py
+Caso o código fonte do arquivo for modificado precisará refazer o arquivo executável, se for preciso use esse código em um terminal:
+pyinstaller --onefile --noconsole --add-data "assets;assets" index.py 
 
-o arquivo index.spec e as pastas build e dist também foi criada automaticamente pelo comando para que o arquivo executável funcione. Então quando for mudar o arquivo e quiser o executável novamente apague o arquivo e a pasta que citei e coloque o código pyinstaller --onefile --noconsole --add-data "assets;assets" index.py no terminal para que ele crie novamente, depois é só buscar o arquivo executável na pasta em que ele foi criada e mover para o semanal.
+o arquivo index.spec e as pastas build e dist foram criadas automaticamente pelo comando que torna o código em arquivo executável. OBS: O arquivo executável fica dentro da pasta "dist"
 
-Se você tentar rodar em outro computador provavelmente não conseguirá, pois os diretórios usados para a junção dos arquivos são desse computador específico. O arquivo executável agora está servindo como quebra galho. Se a principal der bug e não ache a máquina é só mudar o nome do arquivo pdf para que o executável junte só com base nos nomes dos arquivos.
+Como funciona esse aplicativo funciona?
+ Você clica no botão "selecionar" e escolhe que pdfs você quer que sejam somados. Após isso ele procura o nome da máquina em cada folha para assim poder ser renomeado e somado com os pdfs semanais da pasta de produção. Se der erro em algum arquivo em que ele não foi reconhecido você muda o nome dele exatamente para o que pdf correspondente que está na pasta produção, após isso você clica novamente em selecionar, seleciona o arquivo que você renomeu e escolhe a opção de juntar de forma simples. Dessa forma invés do código procurar linha por linha o nome da máquina ele irá somente comparar o nome do seu arquivo com o da pasta de produção.
