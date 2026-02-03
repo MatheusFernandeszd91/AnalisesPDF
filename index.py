@@ -71,33 +71,36 @@ class JanelaPrincipal(QMainWindow):
 
         if caminhos:
             self.checkbox_avancar = QCheckBox("Avançar", self)
-            self.checkbox_avancar.setGeometry(188, 254, 100, 30)
+            self.checkbox_avancar.setGeometry(193, 254, 100, 30)
             self.checkbox_avancar.show()
 
             # Atualiza apenas o label de seleção
-            self.label_feedback_selecao.setText(f"{len(caminhos)} PDF(s) selecionado(s), avançar?\n\nCaso queira juntar no método simples marque essa checkbox!")
+            num_pfds_totais = len(caminhos)
+            self.label_feedback_selecao.setText(f"{num_pfds_totais} PDF(s) selecionado(s), avançar?\n\nCaso queira juntar no método simples marque essa checkbox!")
             self.checkbox_avancar_simples = QCheckBox("Avançar no simples", self)
             self.checkbox_avancar_simples.setGeometry(319, 279, 100, 30)
             self.checkbox_avancar_simples.show()
-            self.checkbox_avancar_simples.clicked.connect(lambda: self.checkbox_clicada_simples(caminhos))
-            
-            self.label_feedback_processamento.setText("")  #limpa mensagens antigas e começa atualizar
-            
-            self.checkbox_avancar.clicked.connect(lambda: self.checkbox_clicada(caminhos))
+            self.checkbox_avancar_simples.clicked.connect(lambda: self.checkbox_clicada_simples(num_pfds_totais, caminhos))
+            self.checkbox_avancar.clicked.connect(lambda: self.checkbox_clicada(num_pfds_totais, caminhos))
 
-    def checkbox_clicada(self, caminhos):
+    def checkbox_clicada(self,num_pdfs_totais, caminhos):
         if self.checkbox_avancar.isChecked():
+            self.checkbox_avancar.hide()
+            self.checkbox_avancar_simples.hide()
             # soma_pdfs agora é um gerador, processa e atualiza a interface em tempo real
-            for estado, nome, mensagem in soma_pdfs(caminhos):
+            for mensagem,mensagem_contador_pdfs in soma_pdfs(num_pdfs_totais,caminhos):
                 self.label_feedback_processamento.setText(mensagem)  # <-- usa o label de processamento
+                self.label_feedback_selecao.setText(mensagem_contador_pdfs)
                 QApplication.processEvents()  # força refresh da interface
                 
-    def checkbox_clicada_simples(self, caminhos):
+    def checkbox_clicada_simples(self,num_pdfs_totais, caminhos):
         if self.checkbox_avancar_simples.isChecked():
-            # soma_pdfs agora é um gerador, processa e atualiza a interface em tempo real
-            for estado, nome, mensagem in soma_pdfs_simples(caminhos):
-                self.label_feedback_processamento.setText(mensagem)  # <-- usa o label de processamento
-                QApplication.processEvents()  # força refresh da interface
+            self.checkbox_avancar.hide()
+            self.checkbox_avancar_simples.hide()
+            for mensagem,mensagem_contador_pdfs in soma_pdfs_simples(num_pdfs_totais,caminhos):
+                self.label_feedback_processamento.setText(mensagem)
+                self.label_feedback_selecao.setText(mensagem_contador_pdfs)
+                QApplication.processEvents()
                 
 if __name__ == "__main__":
     app = QApplication(sys.argv)

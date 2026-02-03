@@ -18,7 +18,6 @@ def Renomear_arquivos(pdf):
         nome_sem_extensao = os.path.splitext(pdf)[0]
         primeira_pagina.save(os.path.join(diretorio, f"{nome_sem_extensao}-pagina-1.jpg"), "JPEG")
 
-        
         text = pytesseract.image_to_string(os.path.join(diretorio,f"{nome_sem_extensao}-pagina-1.jpg"))
         linhas = text.split("\n")
 
@@ -100,7 +99,7 @@ def Renomear_arquivos(pdf):
                 print("Achei")
                 return "PÁ CARREGADEIRA.pdf"
             
-            elif "PENEIRA" in linha:
+            elif "PENEIRA G" in linha:
                 print("Achei")
                 return "PENEIRA GRANDE.pdf"
             

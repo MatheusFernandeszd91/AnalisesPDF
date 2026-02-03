@@ -17,7 +17,8 @@ PASTA_SAIDA = os.path.expanduser(
     r"~\Downloads\CHECKLIST - MATHEUS\CHECKLISTS - SOMADOS"
 )
 
-def soma_pdfs(lista_pdfs_usuario=None):
+def soma_pdfs(num_pdfs_totais,lista_pdfs_usuario=None):
+    contador_pdfs_comentario = 0
     """
     Gera resultados à medida que processa cada arquivo.
     Retorna tupla (estado: bool, nome_arquivo: str, mensagem: str) a cada yield.
@@ -31,6 +32,7 @@ def soma_pdfs(lista_pdfs_usuario=None):
         for pdf_semanal in os.listdir(PDFS_SEMANAIS):
             if novo_nome == pdf_semanal:
                 encontrado = True
+                contador_pdfs_comentario += 1
                 task = ilovepdf.new_task("merge")
 
                 caminho_pdf_semanal = os.path.join(PDFS_SEMANAIS, pdf_semanal)
@@ -54,7 +56,8 @@ def soma_pdfs(lista_pdfs_usuario=None):
                         os.rename(arquivo_baixado, novo_caminho)
 
                         mensagem = f"✅ PDFs combinados e salvos como '{nome_final}'!"
-                        yield (True, nome_final, mensagem)
+                        mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos."
+                        yield (mensagem,mensagem_contador_pdfs)
 
                         # esse yield retorna o valor booleano true quando ele de fato é encontrado e renomeado, junto da mensagem.
 
@@ -63,8 +66,10 @@ def soma_pdfs(lista_pdfs_usuario=None):
                 break  # achou o PDF, não precisa continuar procurando
 
         if not encontrado:
+            contador_pdfs_comentario += 1
             mensagem = f"❌'{novo_nome}' não condiz com nenhum dos PDFs semanais!"
-            yield (False, novo_nome, mensagem)
+            mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos."
+            yield (mensagem,mensagem_contador_pdfs)
             caminho_a_ser_apagado = "C:/Users/BPM A-0110/Downloads/CHECKLIST - MATHEUS/CHECKLISTS - DIGITALIZADOS/"
             pdf_errado = pdf_usuario.replace(caminho_a_ser_apagado,"")
             pdfs_nao_encontrados.append(pdf_errado)
@@ -76,7 +81,8 @@ def soma_pdfs(lista_pdfs_usuario=None):
             os.remove(caminho_completo_foto)
 
     mensagem = "✅ Todos os seus arquivos foram analisados."
-    yield (True, novo_nome, mensagem)
+    mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos."
+    yield (mensagem,mensagem_contador_pdfs)
     
     print(mensagem)
 
@@ -85,13 +91,15 @@ def soma_pdfs(lista_pdfs_usuario=None):
         for pdf in pdfs_nao_encontrados:
             print("\n",pdf)
 
-def soma_pdfs_simples(lista_pdfs_usuario=None):
+def soma_pdfs_simples(num_pdfs_totais,lista_pdfs_usuario=None):
+    contador_pdfs_comentario = 0
     ilovepdf = ILovePdf(PUBLIC_KEY, verify_ssl=True)
     for pdf_usuario in lista_pdfs_usuario:
         encontrado_simples = False
         nome_arquivo_usuario_simples = os.path.basename(pdf_usuario)
         for pdf_semanal in os.listdir(PDFS_SEMANAIS):
             if nome_arquivo_usuario_simples == pdf_semanal:
+                contador_pdfs_comentario += 1
                 encontrado_simples = True
                 task = ilovepdf.new_task("merge")
 
@@ -115,7 +123,8 @@ def soma_pdfs_simples(lista_pdfs_usuario=None):
                         os.rename(arquivo_baixado, novo_caminho)
 
                         mensagem = f"✅ PDFs combinados e salvos como '{nome_final}'!"
-                        yield (True, nome_final, mensagem)
+                        mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos"
+                        yield (mensagem,mensagem_contador_pdfs)
 
                         # esse yield retorna o valor booleano true quando ele de fato é encontrado e renomeado, junto da mensagem.
 
@@ -125,5 +134,10 @@ def soma_pdfs_simples(lista_pdfs_usuario=None):
 
         if not encontrado_simples:
             mensagem = f"❌'{pdf_usuario}' não condiz com nenhum dos PDFs semanais!"
-            yield (False,nome_arquivo_usuario_simples, mensagem)
+            mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos."
+            yield (mensagem,mensagem_contador_pdfs)
             pdfs_nao_encontrados.append(nome_arquivo_usuario_simples)
+
+    mensagem = "✅ Todos os seus arquivos foram analisados."
+    mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos."
+    yield (mensagem,mensagem_contador_pdfs)
