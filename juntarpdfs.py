@@ -58,6 +58,8 @@ def soma_pdfs(num_pdfs_totais,lista_pdfs_usuario=None):
                         mensagem = f"✅ PDFs combinados e salvos como '{nome_final}'!"
                         mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos."
                         yield (mensagem,mensagem_contador_pdfs)
+                        caminho_para_deletar_arquivo = PDFS_DIGITALIZADOS + "/" + novo_nome
+                        os.remove(caminho_para_deletar_arquivo)
 
                         # esse yield retorna o valor booleano true quando ele de fato é encontrado e renomeado, junto da mensagem.
 
@@ -125,6 +127,8 @@ def soma_pdfs_simples(num_pdfs_totais,lista_pdfs_usuario=None):
                         mensagem = f"✅ PDFs combinados e salvos como '{nome_final}'!"
                         mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos"
                         yield (mensagem,mensagem_contador_pdfs)
+                        caminho_para_deletar_arquivo = PDFS_DIGITALIZADOS + "/" + nome_arquivo_usuario_simples
+                        os.remove(caminho_para_deletar_arquivo)
 
                         # esse yield retorna o valor booleano true quando ele de fato é encontrado e renomeado, junto da mensagem.
 
