@@ -26,6 +26,7 @@ def soma_pdfs(num_pdfs_totais,lista_pdfs_usuario=None):
     ilovepdf = ILovePdf(PUBLIC_KEY, verify_ssl=True)
 
     for pdf_usuario in lista_pdfs_usuario:
+        nome_arquivo = os.path.basename(pdf_usuario)
         novo_nome = Renomear_arquivos(pdf_usuario)
 
         encontrado = False
@@ -58,7 +59,7 @@ def soma_pdfs(num_pdfs_totais,lista_pdfs_usuario=None):
                         mensagem = f"✅ PDFs combinados e salvos como '{nome_final}'!"
                         mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos."
                         yield (mensagem,mensagem_contador_pdfs)
-                        caminho_para_deletar_arquivo = PDFS_DIGITALIZADOS + "/" + novo_nome
+                        caminho_para_deletar_arquivo = PDFS_DIGITALIZADOS + "/" + nome_arquivo
                         os.remove(caminho_para_deletar_arquivo)
 
                         # esse yield retorna o valor booleano true quando ele de fato é encontrado e renomeado, junto da mensagem.
