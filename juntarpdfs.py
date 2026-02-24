@@ -1,6 +1,9 @@
 from pylovepdf.ilovepdf import ILovePdf
 import os
 from renomeio_arquivo.renomeio_arquivos_usuarios import Renomear_arquivos
+from datetime import datetime
+ano_atual = datetime.now().strftime("%Y")
+
 pdfs_nao_encontrados = []
 
 PUBLIC_KEY = "project_public_e95c56074b3098c8d73df5d96c815669_PwZWH39ba970b51131ae53000eaa82c6c4959"
@@ -9,8 +12,10 @@ PDFS_DIGITALIZADOS = os.path.expanduser(
     r"C:\Users\BPM A-0110\Downloads\CHECKLIST - MATHEUS\CHECKLISTS - DIGITALIZADOS"
 )
 
-PDFS_SEMANAIS = os.path.expanduser(
-    r"\\10.0.0.194\op04.4-ast_produção\1. APRENDIZ - PRODUÇÃO\7. CHECKLIST 2026\CHECKLIST - PDF"
+PDFS_SEMANAIS = os.path.join(
+    r"\\10.0.0.194\op04.4-ast_produção\1. APRENDIZ - PRODUÇÃO",
+    f"7. CHECKLIST {ano_atual}",
+    "CHECKLIST - PDF"
 )
 
 PASTA_SAIDA = os.path.expanduser(
