@@ -1,5 +1,6 @@
 Caso o código fonte do arquivo for modificado precisará refazer o arquivo executável, se for preciso use esse código em um terminal:
-pyinstaller --onefile --noconsole --add-data "assets;assets" index.py 
+
+pyinstaller --onefile --noconsole --add-data "assets;assets" --add-data "Tesseract-OCR;Tesseract-OCR" --add-data "poppler;poppler" --hidden-import=pytesseract --hidden-import=PIL --hidden-import=pdf2image index.py
 
 o arquivo index.spec e as pastas build e dist foram criadas automaticamente pelo comando que torna o código em arquivo executável. OBS: O arquivo executável fica dentro da pasta "dist"
 
