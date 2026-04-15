@@ -2,10 +2,10 @@ import os
 from pdf2image import convert_from_path
 from pytesseract import pytesseract
 
-poppler_path = r"C:\poppler-25.07.0\Library\bin" #Precisa para funcionar
-diretorio = r"C:\Users\BPM A-0110\Downloads\CHECKLIST - MATHEUS\CHECKLISTS - DIGITALIZADOS"
-caminho_teserract = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
-pytesseract.tesseract_cmd = caminho_teserract
+poppler_path = os.path.join(os.getcwd(), "poppler-25.12.0", "Library", "bin")
+diretorio = r"C:\Users\BPM A-0110\Documents\CHECKLIST\CHECKLISTS - DIGITALIZADOS"
+caminho_tesseract = os.path.join("Tesseract-OCR", "tesseract.exe")
+pytesseract.tesseract_cmd = caminho_tesseract
 
 def Renomear_arquivos(pdf):
 

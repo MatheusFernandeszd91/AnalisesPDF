@@ -8,10 +8,6 @@ pdfs_nao_encontrados = []
 
 PUBLIC_KEY = "project_public_e95c56074b3098c8d73df5d96c815669_PwZWH39ba970b51131ae53000eaa82c6c4959"
 
-PDFS_DIGITALIZADOS = os.path.expanduser(
-    r"C:\Users\BPM A-0110\Downloads\CHECKLIST - MATHEUS\CHECKLISTS - DIGITALIZADOS"
-)
-
 PDFS_SEMANAIS = os.path.join(
     r"\\10.0.0.194\op04.4-ast_produção\1. APRENDIZ - PRODUÇÃO",
     f"7. CHECKLIST {ano_atual}",
@@ -19,7 +15,7 @@ PDFS_SEMANAIS = os.path.join(
 )
 
 PASTA_SAIDA = os.path.expanduser(
-    r"~\Downloads\CHECKLIST - MATHEUS\CHECKLISTS - SOMADOS"
+    r"~\Downloads\CHECKLIST'S ATUALIZADOS"
 )
 
 def soma_pdfs(num_pdfs_totais,lista_pdfs_usuario=None):
@@ -31,7 +27,6 @@ def soma_pdfs(num_pdfs_totais,lista_pdfs_usuario=None):
     ilovepdf = ILovePdf(PUBLIC_KEY, verify_ssl=True)
 
     for pdf_usuario in lista_pdfs_usuario:
-        nome_arquivo = os.path.basename(pdf_usuario)
         novo_nome = Renomear_arquivos(pdf_usuario)
 
         encontrado = False
@@ -64,8 +59,7 @@ def soma_pdfs(num_pdfs_totais,lista_pdfs_usuario=None):
                         mensagem = f"✅ PDFs combinados e salvos como '{nome_final}'!"
                         mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos."
                         yield (mensagem,mensagem_contador_pdfs)
-                        caminho_para_deletar_arquivo = PDFS_DIGITALIZADOS + "/" + nome_arquivo
-                        os.remove(caminho_para_deletar_arquivo)
+                        os.remove(pdf_usuario)
 
                         # esse yield retorna o valor booleano true quando ele de fato é encontrado e renomeado, junto da mensagem.
 
@@ -78,15 +72,15 @@ def soma_pdfs(num_pdfs_totais,lista_pdfs_usuario=None):
             mensagem = f"❌'{novo_nome}' não condiz com nenhum dos PDFs semanais!"
             mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos."
             yield (mensagem,mensagem_contador_pdfs)
-            caminho_a_ser_apagado = "C:/Users/BPM A-0110/Downloads/CHECKLIST - MATHEUS/CHECKLISTS - DIGITALIZADOS/"
-            pdf_errado = pdf_usuario.replace(caminho_a_ser_apagado,"")
-            pdfs_nao_encontrados.append(pdf_errado)
+            pdfs_nao_encontrados.append(pdf_usuario)
+
+        pasta_usuario = os.path.dirname(pdf_usuario)
+        print(pasta_usuario)
     
-    for foto in os.listdir(PDFS_DIGITALIZADOS): #Esse proceso é para apagar todas as fotos que são geradas automaticamente na pasta
-        nome_foto = os.path.basename(foto)
-        if nome_foto.endswith(".jpg"):
-            caminho_completo_foto = os.path.join(PDFS_DIGITALIZADOS,foto)
-            os.remove(caminho_completo_foto)
+    for foto in os.listdir(pasta_usuario):
+        if foto.endswith(".jpg"):
+            caminho_foto = os.path.join(pasta_usuario, foto)
+            os.remove(caminho_foto)
 
     mensagem = "✅ Todos os seus arquivos foram analisados."
     mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos."
@@ -133,8 +127,7 @@ def soma_pdfs_simples(num_pdfs_totais,lista_pdfs_usuario=None):
                         mensagem = f"✅ PDFs combinados e salvos como '{nome_final}'!"
                         mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos"
                         yield (mensagem,mensagem_contador_pdfs)
-                        caminho_para_deletar_arquivo = PDFS_DIGITALIZADOS + "/" + nome_arquivo_usuario_simples
-                        os.remove(caminho_para_deletar_arquivo)
+                        os.remove(pdf_usuario)
 
                         # esse yield retorna o valor booleano true quando ele de fato é encontrado e renomeado, junto da mensagem.
 
