@@ -21,86 +21,86 @@ def Renomear_arquivos(pdf):
         text = pytesseract.image_to_string(os.path.join(diretorio,f"{nome_sem_extensao}-pagina-1.jpg"))
         linhas = text.split("\n")
 
-        for linha in linhas:
+        texto = text.upper()
 
-            if "BOB VOLVO - 02" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "BOB VOLVO - 02.pdf"
-            
-            elif "BOBCAT 226 2013 - 03" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "BOBCAT 226 2013 - 03.pdf"
-            
-            elif "BOBCAT 226 2015 - 04" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "BOBCAT 226 2015 - 04.pdf"
-            
-            elif "BOBCAT 226 2015 - 05" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "BOBCAT 226 2015 - 05.pdf"
+        if "BOB VOLVO - 02" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "BOB VOLVO - 02.pdf"
+        
+        elif "BOBCAT 226 2013 - 03" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "BOBCAT 226 2013 - 03.pdf"
+        
+        elif "BOBCAT 226 2015 - 04" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "BOBCAT 226 2015 - 04.pdf"
+        
+        elif "BOBCAT 226 2015 - 05" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "BOBCAT 226 2015 - 05.pdf"
 
-            elif "BOBCAT 242 - 01" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "BOBCAT 242 - 01.pdf"
-            
-            elif "1113" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "CAÇAMBA 1113.pdf"
-            
-            elif "2324" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "CAÇAMBA 2324.pdf"
-            
-            elif "FORD" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "CAÇAMBA FORD.pdf"
-            
-            elif "AZUL" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "CAÇAMBINHA AZUL.pdf"
-            
-            elif "VERMELHA" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "CAÇAMBINHA VERMELHA.pdf"
+        elif "BOBCAT 242 - 01" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "BOBCAT 242 - 01.pdf"
+        
+        elif "1113" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "CAÇAMBA 1113.pdf"
+        
+        elif "2324" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "CAÇAMBA 2324.pdf"
+        
+        elif "FORD" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "CAÇAMBA FORD.pdf"
+        
+        elif "AZUL" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "CAÇAMBINHA AZUL.pdf"
+        
+        elif "VERMELHA" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "CAÇAMBINHA VERMELHA.pdf"
 
-            elif "CARRO STRADA" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "CARRO STRADA.pdf"
-            
-            elif "ELEVADOR BANQUETA 1" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "ELEVADOR BANQUETA 1.pdf"
-            
-            elif "ELEVADOR BANQUETA ESTRADA" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "ELEVADOR BANQUETA ESTRADA.pdf"
-            
-            elif "GA - 55" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "GA - 55.pdf"
-            
-            elif "GA - 90" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "GA - 90.pdf"
-            
-            elif "GA - 160" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "GA - 160.pdf"
-            
-            elif "GUINHO BANQUETA 3" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "GUINCHO BANQUETA 3.pdf"
-            
-            elif "KSS" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "MÁQUINA CLASSIFICADORA - KSS.pdf"
-            
-            elif "CARREGADEIRA 924H" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "PÁ CARREGADEIRA.pdf"
-            
-            elif "PENEIRA G" in linha:
-                print("ARQUIVO ENCONTRADO")
-                return "PENEIRA GRANDE.pdf"
-        else:
-            print("Não foi encontrado nenhum arquivo.")
+        elif "CARRO STRADA" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "CARRO STRADA.pdf"
+        
+        elif "ELEVADOR BANQUETA 1" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "ELEVADOR BANQUETA 1.pdf"
+        
+        elif "ELEVADOR BANQUETA ESTRADA" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "ELEVADOR BANQUETA ESTRADA.pdf"
+        
+        elif "GA - 55" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "GA - 55.pdf"
+        
+        elif "GA - 90" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "GA - 90.pdf"
+        
+        elif "GA - 160" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "GA - 160.pdf"
+        
+        elif "GUINHO BANQUETA 3" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "GUINCHO BANQUETA 3.pdf"
+        
+        elif "KSS" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "MÁQUINA CLASSIFICADORA - KSS.pdf"
+        
+        elif "CARREGADEIRA 924H" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "PÁ CARREGADEIRA.pdf"
+        
+        elif "PENEIRA G" in texto:
+            print("ARQUIVO ENCONTRADO")
+            return "PENEIRA GRANDE.pdf"
+    else:
+        print("Não foi encontrado nenhum arquivo.")

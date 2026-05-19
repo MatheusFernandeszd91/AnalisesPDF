@@ -1,7 +1,7 @@
 import sys, os
 from PyQt5.QtWidgets import QApplication, QMainWindow, QPushButton, QLabel, QFileDialog, QCheckBox
 from PyQt5.QtGui import QIcon, QPixmap, QFont
-from juntarpdfs import soma_pdfs, soma_pdfs_simples
+from juntar_pdfs_biblio import soma_pdfs, soma_pdfs_simples
 
 
 def resource_path(relative_path):

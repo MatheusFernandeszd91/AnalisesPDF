@@ -65,22 +65,6 @@ def soma_pdfs(num_pdfs_totais,lista_pdfs_usuario=None):
 
                         break
 
-                    elif (nome in os.listdir(PASTA_SAIDA)):
-                        arquivo_baixado = os.path.join(PASTA_SAIDA, nome)
-
-                        nome_base, extensao = os.path.splitext(nome_final)
-                        novo_nome = f"{nome_base} (1){extensao}"
-
-                        novo_caminho = os.path.join(PASTA_SAIDA, novo_nome)
-                        os.rename(arquivo_baixado, novo_caminho)
-
-                        mensagem = f"✅ PDFs combinados e salvos como '{nome_final}'!"
-                        mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos."
-                        yield (mensagem,mensagem_contador_pdfs)
-                        os.remove(pdf_usuario)
-
-                        break
-
                 break  # achou o PDF, não precisa continuar procurando
 
         if not encontrado:
@@ -146,22 +130,6 @@ def soma_pdfs_simples(num_pdfs_totais,lista_pdfs_usuario=None):
                         os.remove(pdf_usuario)
 
                         # esse yield retorna o valor booleano true quando ele de fato é encontrado e renomeado, junto da mensagem.
-
-                        break
-                    
-                    elif (nome in os.listdir(PASTA_SAIDA)):
-                        arquivo_baixado = os.path.join(PASTA_SAIDA, nome)
-
-                        nome_base, extensao = os.path.splitext(nome_final)
-                        novo_nome = f"{nome_base} (1){extensao}"
-
-                        novo_caminho = os.path.join(PASTA_SAIDA, novo_nome)
-                        os.rename(arquivo_baixado, novo_caminho)
-
-                        mensagem = f"✅ PDFs combinados e salvos como '{nome_final}'!"
-                        mensagem_contador_pdfs = f"Foram analisados {contador_pdfs_comentario}/{num_pdfs_totais} arquivos."
-                        yield (mensagem,mensagem_contador_pdfs)
-                        os.remove(pdf_usuario)
 
                         break
                     
