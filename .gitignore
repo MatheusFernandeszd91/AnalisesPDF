@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 index.spec
+venv/
+wanba/
+dist/
+build/

@@ -3,7 +3,6 @@ from PyQt5.QtWidgets import QApplication, QMainWindow, QPushButton, QLabel, QFil
 from PyQt5.QtGui import QIcon, QPixmap, QFont
 from juntar_pdfs_biblio import soma_pdfs, soma_pdfs_simples
 
-
 def resource_path(relative_path):
     """Permite acessar recursos mesmo quando empacotado com PyInstaller"""
     if hasattr(sys, '_MEIPASS'):
@@ -20,7 +19,6 @@ class JanelaPrincipal(QMainWindow):
 
         label_imagem_background = QLabel(self)
         pixmap = QPixmap(resource_path("assets/images/BrazilParaibaMine.jpg"))
-        #Esse resource_path é para que seja possível o executável identificar as imagens
         pixmap = pixmap.scaled(686, 336)
         label_imagem_background.setPixmap(pixmap)  
         label_imagem_background.setGeometry(0, 0, 800, 336)  

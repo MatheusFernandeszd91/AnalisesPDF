@@ -7,6 +7,30 @@ diretorio = r"C:\Users\BPM A-0110\Documents\CHECKLIST\CHECKLISTS - DIGITALIZADOS
 caminho_tesseract = os.path.join("Tesseract-OCR", "tesseract.exe")
 pytesseract.tesseract_cmd = caminho_tesseract
 
+MAPA_PDFS = {
+    "BOB VOLVO - 02": "BOB VOLVO - 02.pdf",
+    "BOBCAT 226 2013 - 03": "BOBCAT 226 2013 - 03.pdf",
+    "BOBCAT 226 2015 - 04": "BOBCAT 226 2015 - 04.pdf",
+    "BOBCAT 226 2015 - 05": "BOBCAT 226 2015 - 05.pdf",
+    "BOBCAT 242 - 01": "BOBCAT 242 - 01.pdf",
+    "1113": "CAÇAMBA 1113.pdf",
+    "2324": "CAÇAMBA 2324.pdf",
+    "FORD": "CAÇAMBA FORD.pdf",
+    "AZUL": "CAÇAMBINHA AZUL.pdf",
+    "VERMELHA": "CAÇAMBINHA VERMELHA.pdf",
+    "CARRO STRADA": "CARRO STRADA.pdf",
+    "ELEVADOR BANQUETA 1": "ELEVADOR BANQUETA 1.pdf",
+    "ELEVADOR BANQUETA ESTRADA": "ELEVADOR BANQUETA ESTRADA.pdf",
+    "GA - 55": "GA - 55.pdf",
+    "GA - 90": "GA - 90.pdf",
+    "GA - 160": "GA - 160.pdf",
+    "GUINHO BANQUETA 3": "GUINCHO BANQUETA 3.pdf",
+    "KSS": "MÁQUINA CLASSIFICADORA - KSS.pdf",
+    "CARREGADEIRA 924H": "PÁ CARREGADEIRA 924H.pdf",
+    "K922": "PÁ CARREGADEIRA KRAFT.PDF",
+    "PENEIRA G": "PENEIRA GRANDE.pdf"
+}
+
 def Renomear_arquivos(pdf):
 
     if pdf.endswith(".pdf"):  # só processa PDFs
@@ -19,6 +43,14 @@ def Renomear_arquivos(pdf):
         primeira_pagina.save(os.path.join(diretorio, f"{nome_sem_extensao}-pagina-1.jpg"), "JPEG")
 
         text = pytesseract.image_to_string(os.path.join(diretorio,f"{nome_sem_extensao}-pagina-1.jpg"))
+
+        texto = text.upper()
+
+        for palavra_chave, nome_pdf in MAPA_PDFS.items():
+            if palavra_chave in texto:
+                print("ARQUIVO ENCONTRADO")
+                return nome_pdf
+
         linhas = text.split("\n")
 
         texto = text.upper()
